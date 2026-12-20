@@ -4,7 +4,7 @@ import chromadb
 from groq import Groq
 from sentence_transformers import SentenceTransformer
 
-MODEL = "llama-3.1-8b-instant"   # free model on Groq
+MODEL = "openai/gpt-oss-120b"
 MAX_REVISIONS = 2
 
 llm = Groq(api_key=os.environ["GROQ_API_KEY"])
